@@ -1,0 +1,23 @@
+# Python 运行缓存（自动生成，不进仓库）
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 本机个人偏好与用户数据（收藏、角色锁定服装、随机勾选池、自定义画幅记忆，属于个人隐私）
+presets/user_*.json
+
+# 开发期临时备份与日志（避免污染干净仓库）
+*.bak-*
+_bak_*
+*.tmp
+*.log
+
+# 打包发布的压缩包（单独分发，不重复提交进 git 历史）
+*.zip
+*.tar.gz
+
+# 系统与编辑器杂项
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

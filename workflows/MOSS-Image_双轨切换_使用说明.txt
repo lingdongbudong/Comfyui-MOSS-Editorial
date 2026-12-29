@@ -1,0 +1,42 @@
+================ MOSS-Image 双轨工作流 · 使用说明 ================
+
+【一、左侧公共控制区（上下两轨共用，不受忽略影响）】
+1. 分辨率控制（ResolutionSelector）：调一次画幅与百万像素，上下两套同步生效（默认 9:16 · 2MP）。
+2. 提示词插件（★ MOSS 提示词 · 场景换装）：点「⚙ 打开设置面板」选角色/服装/场景/画框/内置姿势深度图/9档画面风格。
+   · 选「③ 场景」自动切换为场景母题（深度强度自动归 0）；
+   · 选「⑤ 姿势参考」自动切换为深度图模式；
+   · 右侧「场景」栏顶部支持一键在「场景母题 ↔ 深度图」间来回切换。
+3. 忽略多框（Fast Groups Bypasser）：一键开关下方 4 个分组框。
+4. 随机种子：上下两套共用同一个种子，方便同图对比。
+
+【二、四大分组框一键切换建议】
+● 日常快速抽卡 / 试姿势 / 挑构图（约 31 秒/张）：
+  → 开启「① MOSS 8步加速版」，关闭 ②、③、④。
+● 终稿精修 / 写实 Cosplay / 日系胶片（约 100 秒/张）：
+  → 关闭 ①，开启「② MOSS 25步原版」。
+● 写实 / 胶片 Cosplay / 2.5D CG 极速超分 2.0x（4K 级 · 超分约 10 秒）：
+  → 开启 ② + 开启「③ 写实超分 2.0x（OmniSR）」，关闭 ④。
+● 纯二次元 / 赛璐珞 / 高光厚涂 / 90年代复古 / 水彩油画 极速超分 2.0x（4K 级 · 超分约 2.6 秒）：
+  → 开启 ② + 开启「④ 二次元超分 2.0x（AnimeJaNai）」，关闭 ③。
+● 不需要超分（出 1x 原图）：
+  → ③ 和 ④ 全部关闭（忽略），1x 原图自动透传保存，0 额外耗时。
+  ⚠ 注意：③ 和 ④ 请二选一开启，不要同时开（同时开会叠加放大到 4.0x）。
+
+【三、自定义超分倍率（改各自组内 ImageScaleBy 缩放系数）】
+● ③ 写实超分（OmniSR_X4_DIV2K）：0.35 = 1.4x ｜ 0.50 = 2.0x（默认）｜ 1.0 = 4.0x
+● ④ 二次元超分（2x_AnimeJaNai）：0.70 = 1.4x ｜ 1.00 = 2.0x（默认）
+
+【四、工作流所需模型存放目录（相对 ComfyUI/models/）】
+● 主模型 UNET：models/diffusion_models/MOSS/moss_image_sft_bf16.safetensors
+● 文本编码器 CLIP：models/text_encoders/MOSS/qwen3.5_9b_int8_convrot.safetensors
+● 解码器 VAE：models/vae/MOOS/flux2-vae_small.safetensors
+● 8 步加速 LoRA（仅 ① 组）：models/loras/MOSS/MOSS-Image-SFT-8-steps.safetensors
+● 深度控制 LoRA（①② 组）：models/loras/MOSS/moss_image_color_depth_control.safetensors
+● 二次元画风 LoRA（仅 ① 组可选）：models/loras/MOSS/Sonsp_Moss_Style_v3_10000.safetensors
+● 写实超分模型（③ 组）：models/upscale_models/OmniSR_X4_DIV2K.safetensors
+● 二次元超分模型（④ 组）：models/upscale_models/2x_AnimeJaNai_HD_V3_Compact.pth
+
+【五、画面风格与 LoRA 防冲突提醒】
+● 选「真人 Cosplay · 写实摄影」或「日系胶片 · 氛围 Cosplay」时，请在 LoRA 管理器中关闭二次元画风 LoRA（如 Sonsp），只保留 8 步加速或深度控制即可。
+● 使用「⑤ 姿势参考」时：选「仅转画框」可 100% 不锁人物身材；选「宽松深度」建议把 MOSSImageControl 的 end_percent 调到 0.25~0.35。
+==================================================================

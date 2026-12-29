@@ -1,0 +1,13 @@
+# 统一换行符：入库一律 LF，保证 diff 干净与跨平台 clone 一致
+* text=auto eol=lf
+
+# 二进制资源，不做换行/文本转换（含内置 poses_cache/ 深度图与 thumbs/ 缩略图）
+*.webp binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.zip binary
+
+# 让 GitHub 语言统计不被大 JSON 与前端脚本稀释
+js/*.js linguist-language=JavaScript
+presets/**/*.json linguist-vendored

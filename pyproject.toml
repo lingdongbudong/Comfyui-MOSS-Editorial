@@ -1,0 +1,24 @@
+[project]
+name = "comfyui-moss-editorial"
+version = "1.23.1"
+description = "ComfyUI 节点：MOSS-Image 官方结构化中文提示词与画框/姿势深度图自动装配 · 103 母题 × 2515 角色 × 1439 内置深度图 × 9 档画面风格"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+dependencies = []
+keywords = ["comfyui", "moss-image", "prompt-generator", "prompt-engineering", "layout-json", "depth-pose", "offline"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: Other/Proprietary License",
+    "Topic :: Multimedia :: Graphics",
+]
+
+[project.urls]
+Repository = "https://github.com/lingdongbudong/Comfyui-MOSS-Editorial"
+Issues = "https://github.com/lingdongbudong/Comfyui-MOSS-Editorial/issues"
+
+[tool.comfy]
+PublisherId = "lingdongbudong"
+DisplayName = "★ MOSS 提示词 · 场景换装"
+Icon = ""
+includes = []

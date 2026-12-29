@@ -1,0 +1,1347 @@
+{
+ "id": "e3aa2048-2c5b-4c13-8c3a-ab743aee323f",
+ "revision": 0,
+ "last_node_id": 249,
+ "last_link_id": 319,
+ "nodes": [
+  {
+   "id": 162,
+   "type": "Fast Groups Bypasser (rgthree)",
+   "pos": [
+    1105.07,
+    3215.09
+   ],
+   "size": [
+    2244.24,
+    70.53
+   ],
+   "flags": {},
+   "order": 0,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [
+    {
+     "label": "可选连接",
+     "name": "OPT_CONNECTION",
+     "type": "*",
+     "links": []
+    }
+   ],
+   "properties": {
+    "matchColors": "",
+    "matchTitle": "MOSS-Image-SFT文生图-25步",
+    "showNav": true,
+    "showAllGraphs": true,
+    "sort": "position",
+    "customSortAlphabet": "",
+    "toggleRestriction": "default"
+   }
+  },
+  {
+   "id": 248,
+   "type": "MOSSEditorialBuilder",
+   "pos": [
+    180.0,
+    2660.0
+   ],
+   "size": [
+    360.0,
+    380.0
+   ],
+   "flags": {},
+   "order": 3,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "画布宽度",
+     "name": "画布宽度",
+     "type": "INT",
+     "widget": {
+      "name": "画布宽度"
+     },
+     "link": 313
+    },
+    {
+     "localized_name": "画布高度",
+     "name": "画布高度",
+     "type": "INT",
+     "widget": {
+      "name": "画布高度"
+     },
+     "link": 314
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "提示词",
+     "name": "提示词",
+     "type": "STRING",
+     "links": [
+      312
+     ]
+    },
+    {
+     "localized_name": "自检报告",
+     "name": "自检报告",
+     "type": "STRING",
+     "links": []
+    },
+    {
+     "localized_name": "元数据",
+     "name": "元数据",
+     "type": "STRING",
+     "links": []
+    },
+    {
+     "localized_name": "姿势深度图",
+     "name": "姿势深度图",
+     "type": "IMAGE",
+     "links": [
+      315
+     ]
+    },
+    {
+     "localized_name": "姿势强度",
+     "name": "姿势强度",
+     "type": "FLOAT",
+     "links": [
+      316
+     ]
+    }
+   ],
+   "title": "★ MOSS 提示词 · 场景换装",
+   "properties": {
+    "Node name for S&R": "MOSSEditorialBuilder"
+   },
+   "widgets_values_named": {
+    "随机种子": 0,
+    "每次重随机": true,
+    "角色": "miku",
+    "母题": "moss_neon_rain_umbrella",
+    "画幅": "9:16",
+    "服装": "自动（跟随母题）",
+    "单品": "",
+    "覆盖提示词": "",
+    "角色随机池": "关闭",
+    "角色随机作品": "",
+    "场景随机池": "关闭",
+    "LORA服装触发词": false,
+    "输出模式": "MOSS画框JSON",
+    "画框布局数据": "",
+    "画布宽度": 0,
+    "画布高度": 0,
+    "姿势参考": "",
+    "姿势对齐人物框": true,
+    "姿势控制强度": 0.75
+   },
+   "color": "#223",
+   "bgcolor": "#335"
+  },
+  {
+   "id": 164,
+   "type": "KSampler",
+   "pos": [
+    2032.92,
+    2370.07
+   ],
+   "size": [
+    273.73,
+    679.7
+   ],
+   "flags": {},
+   "order": 13,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "模型",
+     "name": "model",
+     "type": "MODEL",
+     "link": 203
+    },
+    {
+     "localized_name": "正面条件",
+     "name": "positive",
+     "type": "CONDITIONING",
+     "link": 318
+    },
+    {
+     "localized_name": "负面条件",
+     "name": "negative",
+     "type": "CONDITIONING",
+     "link": 319
+    },
+    {
+     "localized_name": "Latent图像",
+     "name": "latent_image",
+     "type": "LATENT",
+     "link": 206
+    },
+    {
+     "localized_name": "种子",
+     "name": "seed",
+     "type": "INT",
+     "widget": {
+      "name": "seed"
+     },
+     "link": 207
+    },
+    {
+     "localized_name": "步数",
+     "name": "steps",
+     "type": "INT",
+     "widget": {
+      "name": "steps"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "cfg",
+     "name": "cfg",
+     "type": "FLOAT",
+     "widget": {
+      "name": "cfg"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "采样器名称",
+     "name": "sampler_name",
+     "type": "COMBO",
+     "widget": {
+      "name": "sampler_name"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "调度器",
+     "name": "scheduler",
+     "type": "COMBO",
+     "widget": {
+      "name": "scheduler"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "降噪",
+     "name": "denoise",
+     "type": "FLOAT",
+     "widget": {
+      "name": "denoise"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "Latent",
+     "name": "LATENT",
+     "type": "LATENT",
+     "links": [
+      211
+     ]
+    }
+   ],
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.41.0",
+    "Node name for S&R": "KSampler"
+   },
+   "widgets_values": [
+    666,
+    "randomize",
+    25,
+    3,
+    "er_sde",
+    "simple",
+    1
+   ]
+  },
+  {
+   "id": 165,
+   "type": "ResolutionSelector",
+   "pos": [
+    1682.23,
+    2923.53
+   ],
+   "size": [
+    279.16,
+    150
+   ],
+   "flags": {},
+   "order": 2,
+   "mode": 0,
+   "showAdvanced": true,
+   "inputs": [
+    {
+     "localized_name": "宽高比",
+     "name": "aspect_ratio",
+     "type": "COMBO",
+     "widget": {
+      "name": "aspect_ratio"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "百万像素",
+     "name": "megapixels",
+     "type": "FLOAT",
+     "widget": {
+      "name": "megapixels"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "倍数",
+     "name": "multiple",
+     "type": "INT",
+     "widget": {
+      "name": "multiple"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "预览",
+     "name": "preview",
+     "shape": 7,
+     "type": "RESOLUTION_PREVIEW",
+     "widget": {
+      "name": "preview"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "宽度",
+     "name": "width",
+     "type": "INT",
+     "links": [
+      209,
+      313
+     ]
+    },
+    {
+     "localized_name": "高度",
+     "name": "height",
+     "type": "INT",
+     "links": [
+      210,
+      314
+     ]
+    }
+   ],
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.41.0",
+    "Node name for S&R": "ResolutionSelector"
+   },
+   "widgets_values": [
+    "9:16 (Portrait Widescreen)",
+    1,
+    16
+   ],
+   "color": "#233",
+   "bgcolor": "#355"
+  },
+  {
+   "id": 166,
+   "type": "Seed (rgthree)",
+   "pos": [
+    1730.51,
+    2359.17
+   ],
+   "size": [
+    276.59,
+    130
+   ],
+   "flags": {},
+   "order": 3,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [
+    {
+     "dir": 4,
+     "label": "随机种",
+     "name": "SEED",
+     "shape": 3,
+     "type": "INT",
+     "links": [
+      207
+     ]
+    }
+   ],
+   "properties": {
+    "cnr_id": "rgthree-comfy",
+    "randomMax": 1125899906842624,
+    "randomMin": 0
+   },
+   "widgets_values": [
+    976371280621993,
+    "",
+    "",
+    ""
+   ],
+   "color": "#432",
+   "bgcolor": "#653"
+  },
+  {
+   "id": 167,
+   "type": "SkipLayerGuidanceDiTSimple",
+   "pos": [
+    1774.55,
+    2600.85
+   ],
+   "size": [
+    248.51,
+    130
+   ],
+   "flags": {
+    "collapsed": true
+   },
+   "order": 10,
+   "mode": 0,
+   "showAdvanced": true,
+   "inputs": [
+    {
+     "localized_name": "模型",
+     "name": "model",
+     "type": "MODEL",
+     "link": 217
+    },
+    {
+     "localized_name": "双层",
+     "name": "double_layers",
+     "type": "STRING",
+     "widget": {
+      "name": "double_layers"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "单层",
+     "name": "single_layers",
+     "type": "STRING",
+     "widget": {
+      "name": "single_layers"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "开始百分比",
+     "name": "start_percent",
+     "type": "FLOAT",
+     "widget": {
+      "name": "start_percent"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "结束百分比",
+     "name": "end_percent",
+     "type": "FLOAT",
+     "widget": {
+      "name": "end_percent"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "模型",
+     "name": "MODEL",
+     "type": "MODEL",
+     "links": [
+      203
+     ]
+    }
+   ],
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.42.0",
+    "Node name for S&R": "SkipLayerGuidanceDiTSimple"
+   },
+   "widgets_values": [
+    "",
+    "22",
+    0,
+    0.5
+   ]
+  },
+  {
+   "id": 168,
+   "type": "EmptyLatentImage",
+   "pos": [
+    1815.66,
+    2880.71
+   ],
+   "size": [
+    274.04,
+    106
+   ],
+   "flags": {
+    "collapsed": true
+   },
+   "order": 9,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "宽度",
+     "name": "width",
+     "type": "INT",
+     "widget": {
+      "name": "width"
+     },
+     "link": 209
+    },
+    {
+     "localized_name": "高度",
+     "name": "height",
+     "type": "INT",
+     "widget": {
+      "name": "height"
+     },
+     "link": 210
+    },
+    {
+     "localized_name": "批量大小",
+     "name": "batch_size",
+     "type": "INT",
+     "widget": {
+      "name": "batch_size"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "Latent",
+     "name": "LATENT",
+     "type": "LATENT",
+     "links": [
+      206
+     ]
+    }
+   ],
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.41.0",
+    "Node name for S&R": "EmptyLatentImage"
+   },
+   "widgets_values": [
+    1024,
+    1024,
+    1
+   ]
+  },
+  {
+   "id": 169,
+   "type": "VAEDecode",
+   "pos": [
+    1755.21,
+    2679.76
+   ],
+   "size": [
+    140,
+    46
+   ],
+   "flags": {},
+   "order": 14,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "Latent",
+     "name": "samples",
+     "type": "LATENT",
+     "link": 211
+    },
+    {
+     "localized_name": "vae",
+     "name": "vae",
+     "type": "VAE",
+     "link": 212
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "图像",
+     "name": "IMAGE",
+     "type": "IMAGE",
+     "links": [
+      260
+     ]
+    }
+   ],
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.41.0",
+    "Node name for S&R": "VAEDecode"
+   },
+   "color": "#332922",
+   "bgcolor": "#593930"
+  },
+  {
+   "id": 170,
+   "type": "CLIPTextEncode",
+   "pos": [
+    1276.91,
+    2732.25
+   ],
+   "size": [
+    339.59,
+    114.16
+   ],
+   "flags": {
+    "collapsed": false
+   },
+   "order": 12,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "clip",
+     "name": "clip",
+     "type": "CLIP",
+     "link": 213
+    },
+    {
+     "localized_name": "文本",
+     "name": "text",
+     "type": "STRING",
+     "widget": {
+      "name": "text"
+     },
+     "link": 285
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "条件",
+     "name": "CONDITIONING",
+     "type": "CONDITIONING",
+     "links": [
+      204
+     ]
+    }
+   ],
+   "title": "提示词",
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.41.0",
+    "Node name for S&R": "CLIPTextEncode"
+   },
+   "widgets_values": [
+    ""
+   ],
+   "color": "#232",
+   "bgcolor": "#353"
+  },
+  {
+   "id": 171,
+   "type": "CLIPTextEncode",
+   "pos": [
+    1473.06,
+    2719.61
+   ],
+   "size": [
+    472.88,
+    88
+   ],
+   "flags": {
+    "collapsed": true
+   },
+   "order": 11,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "clip",
+     "name": "clip",
+     "type": "CLIP",
+     "link": 214
+    },
+    {
+     "localized_name": "文本",
+     "name": "text",
+     "type": "STRING",
+     "widget": {
+      "name": "text"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "条件",
+     "name": "CONDITIONING",
+     "type": "CONDITIONING",
+     "links": [
+      205
+     ]
+    }
+   ],
+   "title": "负面提示词",
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.41.0",
+    "Node name for S&R": "CLIPTextEncode"
+   },
+   "widgets_values": [
+    "worst quality, bad anatomy, watermark, jpeg artifact\n\n"
+   ],
+   "color": "#322",
+   "bgcolor": "#533"
+  },
+  {
+   "id": 172,
+   "type": "VAELoader",
+   "pos": [
+    1520.0,
+    2536.06
+   ],
+   "size": [
+    210,
+    58
+   ],
+   "flags": {},
+   "order": 4,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "vae名称",
+     "name": "vae_name",
+     "type": "COMBO",
+     "widget": {
+      "name": "vae_name"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "VAE",
+     "name": "VAE",
+     "type": "VAE",
+     "links": [
+      212,
+      317
+     ]
+    }
+   ],
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.41.0",
+    "Node name for S&R": "VAELoader"
+   },
+   "widgets_values": [
+    "MOOS\\flux2-vae_small.safetensors"
+   ],
+   "color": "#323",
+   "bgcolor": "#535"
+  },
+  {
+   "id": 173,
+   "type": "UNETLoader",
+   "pos": [
+    1119.33,
+    2390.45
+   ],
+   "size": [
+    586.4,
+    83.9
+   ],
+   "flags": {},
+   "order": 5,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "UNet名称",
+     "name": "unet_name",
+     "type": "COMBO",
+     "widget": {
+      "name": "unet_name"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "数据类型",
+     "name": "weight_dtype",
+     "type": "COMBO",
+     "widget": {
+      "name": "weight_dtype"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "模型",
+     "name": "MODEL",
+     "type": "MODEL",
+     "links": [
+      217
+     ]
+    }
+   ],
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.41.0",
+    "Node name for S&R": "UNETLoader"
+   },
+   "widgets_values": [
+    "MOSS\\Moss-大师pornmasterMoss_v1_int8_convrot.safetensors",
+    "default"
+   ],
+   "color": "#323",
+   "bgcolor": "#535"
+  },
+  {
+   "id": 174,
+   "type": "Label (rgthree)",
+   "pos": [
+    1220.12,
+    2141.09
+   ],
+   "size": [
+    1411.9,
+    110
+   ],
+   "flags": {
+    "allow_interaction": true
+   },
+   "order": 6,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [],
+   "title": "▶MOSS-Image-文生图-25步",
+   "properties": {
+    "fontSize": 110,
+    "fontFamily": "Arial",
+    "fontColor": "#3CB371",
+    "textAlign": "left",
+    "backgroundColor": "transparent"
+   }
+  },
+  {
+   "id": 175,
+   "type": "CLIPLoader",
+   "pos": [
+    1117.69,
+    2519.37
+   ],
+   "size": [
+    357.62,
+    106
+   ],
+   "flags": {},
+   "order": 7,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "CLIP名称",
+     "name": "clip_name",
+     "type": "COMBO",
+     "widget": {
+      "name": "clip_name"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "类型",
+     "name": "type",
+     "type": "COMBO",
+     "widget": {
+      "name": "type"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "设备",
+     "name": "device",
+     "shape": 7,
+     "type": "COMBO",
+     "widget": {
+      "name": "device"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "CLIP",
+     "name": "CLIP",
+     "type": "CLIP",
+     "links": [
+      213,
+      214
+     ]
+    }
+   ],
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.41.0",
+    "Node name for S&R": "CLIPLoader"
+   },
+   "widgets_values": [
+    "MOSS\\qwen3.5_9b_int8_convrot.safetensors",
+    "moss_image",
+    "default"
+   ],
+   "color": "#323",
+   "bgcolor": "#535"
+  },
+  {
+   "id": 214,
+   "type": "easy cleanGpuUsed",
+   "pos": [
+    1763.8,
+    2815.09
+   ],
+   "size": [
+    178.05,
+    26
+   ],
+   "flags": {
+    "collapsed": false
+   },
+   "order": 15,
+   "mode": 0,
+   "inputs": [
+    {
+     "label": "输入任何",
+     "localized_name": "输入任何",
+     "name": "anything",
+     "type": "*",
+     "link": 260
+    }
+   ],
+   "outputs": [
+    {
+     "label": "输出",
+     "localized_name": "输出",
+     "type": "*",
+     "links": [
+      282
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "easy cleanGpuUsed"
+   },
+   "color": "#233",
+   "bgcolor": "#355"
+  },
+  {
+   "id": 230,
+   "type": "SaveImage",
+   "pos": [
+    2334.45,
+    2377.5
+   ],
+   "size": [
+    389.81,
+    721.04
+   ],
+   "flags": {},
+   "order": 16,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "图片",
+     "name": "images",
+     "type": "IMAGE",
+     "link": 282
+    },
+    {
+     "localized_name": "文件名前缀",
+     "name": "filename_prefix",
+     "type": "STRING",
+     "widget": {
+      "name": "filename_prefix"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "images",
+     "name": "images",
+     "type": "IMAGE",
+     "links": []
+    }
+   ],
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.41.0",
+    "Node name for S&R": "SaveImage"
+   },
+   "widgets_values": [
+    "图片//MOSS/%date:yyyy-MM-dd%/MOSS-文生图"
+   ]
+  },
+  {
+   "id": 233,
+   "type": "StringConcatenate",
+   "pos": [
+    599.53,
+    2775.59
+   ],
+   "size": [
+    468.15,
+    251.46
+   ],
+   "flags": {
+    "collapsed": false
+   },
+   "order": 8,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "字符串A",
+     "name": "string_a",
+     "type": "STRING",
+     "widget": {
+      "name": "string_a"
+     },
+     "link": null
+    },
+    {
+     "label": "",
+     "localized_name": "字符串B",
+     "name": "string_b",
+     "type": "STRING",
+     "widget": {
+      "name": "string_b"
+     },
+     "link": 312
+    },
+    {
+     "label": "分隔符",
+     "localized_name": "分隔符",
+     "type": "STRING",
+     "widget": {
+      "name": "delimiter"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "字符串",
+     "name": "STRING",
+     "type": "STRING",
+     "links": [
+      285
+     ]
+    }
+   ],
+   "title": "自动拼接：官方质量词（本流）+ MOSS场景换装正文",
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.3.61",
+    "Node name for S&R": "StringConcatenate"
+   },
+   "widgets_values": [
+    "",
+    "",
+    ", "
+   ],
+   "color": "#232",
+   "bgcolor": "#353",
+   "shape": 1
+  },
+  {
+   "id": 249,
+   "type": "MOSSImageControl",
+   "pos": [
+    1680.0,
+    2660.0
+   ],
+   "size": [
+    290.0,
+    210.0
+   ],
+   "flags": {},
+   "order": 13,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "positive",
+     "type": "CONDITIONING",
+     "link": 204
+    },
+    {
+     "name": "negative",
+     "type": "CONDITIONING",
+     "link": 205
+    },
+    {
+     "name": "vae",
+     "type": "VAE",
+     "link": 317
+    },
+    {
+     "name": "strength",
+     "type": "FLOAT",
+     "widget": {
+      "name": "strength"
+     },
+     "link": 316
+    },
+    {
+     "name": "start_percent",
+     "type": "FLOAT",
+     "widget": {
+      "name": "start_percent"
+     },
+     "link": null
+    },
+    {
+     "name": "end_percent",
+     "type": "FLOAT",
+     "widget": {
+      "name": "end_percent"
+     },
+     "link": null
+    },
+    {
+     "name": "color_map",
+     "type": "IMAGE",
+     "link": null
+    },
+    {
+     "name": "depth_map",
+     "type": "IMAGE",
+     "link": 315
+    }
+   ],
+   "outputs": [
+    {
+     "name": "positive",
+     "type": "CONDITIONING",
+     "links": [
+      318
+     ]
+    },
+    {
+     "name": "negative",
+     "type": "CONDITIONING",
+     "links": [
+      319
+     ]
+    }
+   ],
+   "title": "MOSS 姿势深度控制（不选姿势时强度=0自动旁路）",
+   "properties": {
+    "Node name for S&R": "MOSSImageControl"
+   },
+   "widgets_values": [
+    0.75,
+    0.0,
+    0.75
+   ],
+   "color": "#233",
+   "bgcolor": "#2a4555"
+  }
+ ],
+ "links": [
+  [
+   203,
+   167,
+   0,
+   164,
+   0,
+   "MODEL"
+  ],
+  [
+   204,
+   170,
+   0,
+   249,
+   0,
+   "CONDITIONING"
+  ],
+  [
+   205,
+   171,
+   0,
+   249,
+   1,
+   "CONDITIONING"
+  ],
+  [
+   206,
+   168,
+   0,
+   164,
+   3,
+   "LATENT"
+  ],
+  [
+   207,
+   166,
+   0,
+   164,
+   4,
+   "INT"
+  ],
+  [
+   209,
+   165,
+   0,
+   168,
+   0,
+   "INT"
+  ],
+  [
+   210,
+   165,
+   1,
+   168,
+   1,
+   "INT"
+  ],
+  [
+   211,
+   164,
+   0,
+   169,
+   0,
+   "LATENT"
+  ],
+  [
+   212,
+   172,
+   0,
+   169,
+   1,
+   "VAE"
+  ],
+  [
+   213,
+   175,
+   0,
+   170,
+   0,
+   "CLIP"
+  ],
+  [
+   214,
+   175,
+   0,
+   171,
+   0,
+   "CLIP"
+  ],
+  [
+   217,
+   173,
+   0,
+   167,
+   0,
+   "MODEL"
+  ],
+  [
+   260,
+   169,
+   0,
+   214,
+   0,
+   "IMAGE"
+  ],
+  [
+   282,
+   214,
+   0,
+   230,
+   0,
+   "IMAGE"
+  ],
+  [
+   285,
+   233,
+   0,
+   170,
+   1,
+   "STRING"
+  ],
+  [
+   312,
+   248,
+   0,
+   233,
+   1,
+   "STRING"
+  ],
+  [
+   313,
+   165,
+   0,
+   248,
+   0,
+   "INT"
+  ],
+  [
+   314,
+   165,
+   1,
+   248,
+   1,
+   "INT"
+  ],
+  [
+   315,
+   248,
+   3,
+   249,
+   7,
+   "IMAGE"
+  ],
+  [
+   316,
+   248,
+   4,
+   249,
+   3,
+   "FLOAT"
+  ],
+  [
+   317,
+   172,
+   0,
+   249,
+   2,
+   "VAE"
+  ],
+  [
+   318,
+   249,
+   0,
+   164,
+   1,
+   "CONDITIONING"
+  ],
+  [
+   319,
+   249,
+   1,
+   164,
+   2,
+   "CONDITIONING"
+  ]
+ ],
+ "groups": [
+  {
+   "id": 7,
+   "title": "MOSS-Image-SFT文生图-25步",
+   "bounding": [
+    1089.76,
+    2298.11,
+    2271.26,
+    873.85
+   ],
+   "color": "#3f789e",
+   "flags": {}
+  }
+ ],
+ "config": {},
+ "extra": {},
+ "version": 0.4
+}

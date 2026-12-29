@@ -1,0 +1,943 @@
+{
+ "_meta": {
+  "source": "civitai.red (MOSS Image + Anime, All-Time Most Reactions Top 15)",
+  "schema": "方案A结构化槽位母题：style / composition / pose_action / scene / lighting / default_character / default_outfit / quality",
+  "count": 10
+ },
+ "seeds": [
+  {
+   "id": "moss_cyborg_neon_eye",
+   "civitai_id": 147521605,
+   "source_url": "https://civitai.red/images/147521605",
+   "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/fa97186e-8f9c-41b9-b86c-7c3800a145a2/original=true/2026-10-31-202853__0.jpeg",
+   "reactions": 1200,
+   "base_model": "MOSS Image (Base) + anime-moss-image V2.0",
+   "title": "CYBORG NEON EYE",
+   "zh": "义眼霓虹特写",
+   "branch": "moss_scene",
+   "aspect": "portrait",
+   "ratio": "2:3",
+   "shot": "特写",
+   "outfit_scope": "upper",
+   "series": "cyber_retro",
+   "genre": "urban",
+   "tags": [
+    "night",
+    "cyberpunk",
+    "interior"
+   ],
+   "character": "",
+   "style": "1990s retro Japanese cyberpunk anime screencap aesthetic, fine anime coloring, subtle 35mm film grain, restrained chromatic aberration, limited dark green-and-black palette.",
+   "composition": "Extreme close-up eye-focus portrait framing, tight crop centered on the upper face and eyes.",
+   "pose_action": "{char} looks directly at the viewer with a calm, piercing gaze, fine eyelashes catching faint specular glints and a delicate subtle mechanical seam traced beneath the eye.",
+   "scene": "Minimalist pitch-dark nocturnal cyberpunk interior space, with only a tiny glowing red neon sign reflected crisply inside {char}'s iris and pupil.",
+   "lighting": "Single pinpoint red neon reflection illuminating the pupil while the rest of the face and surroundings fall into deep emerald-green shadow and high-contrast noir darkness.",
+   "default_character": "A strikingly beautiful adult cyborg woman with short black hair, bangs, pale grey eyes ringed with fine camera-lens mechanical iris segments.",
+   "default_outfit": "High dark cybernetic collar barely visible at the bottom edge of the frame.",
+   "quality": "Masterpiece anime film still, razor-sharp iris detail, moody atmospheric depth.",
+   "raw": "best quality, highres, anime screencap, 1990s (style), retro artstyle, cyberpunk, science fiction, solo, mature female, cyborg, android, extreme close-up, eye focus, looking at viewer, grey eyes, mechanical eye, eyelashes, reflection, short hair, black hair, bangs, night, neon lights, green theme, limited palette, dark, anime coloring, film grain, chromatic aberration\nAn extreme close-up of an adult cyborg woman of twenty-eight, strikingly beautiful, her pale grey iris ringed with fine mechanical segments like a camera lens and a faint seam running just beneath her eye. The tiny reflection of a red neon sign glowing in her pupil is the only light, and the rest of her face falls into deep green shadow.",
+   "zh_slots": {
+    "meta": [
+     "90年代复古赛博动漫",
+     "极近眼部特写",
+     "胶片颗粒",
+     "限定墨绿色调"
+    ],
+    "style": "1990年代复古日本赛博朋克剧场版动漫截图质感，细腻赛璐珞上色、胶片颗粒、轻微色差与克制的暗墨绿限定色调。",
+    "composition": "极近景眼部焦点特写，画面紧紧裁切于上半张脸与双眸之间。",
+    "pose_action": "{char}直视镜头，眼神冷静而锐利，细密睫毛泛起微弱反光，眼下隐约可见一道精致的机械接缝线条。",
+    "scene": "深邃漆黑的赛博夜色室内空间，只有远处红色霓虹招牌的微小倒影清晰映在{char}的瞳孔之中。",
+    "lighting": "瞳孔中那抹微弱的红色霓虹反光是唯一亮源，面部其余区域与背景沉入浓郁的墨绿暗影与高反差黑色调之中。",
+    "default_character": "一位气质冷艳的赛博风格二次元女性，短黑发配齐刘海，浅灰虹膜周围带有如相机镜头般精密的机械刻度环。",
+    "default_outfit": "画面最底端隐约可见的深色机能风高领衣领。",
+    "quality": "剧场版动漫电影定格画质，瞳孔反光细节锐利清晰，氛围克制深邃。"
+   },
+   "layout": {
+    "canvas": "single",
+    "palette": [
+     "暗夜墨绿 #071A14",
+     "深影黑 #050807",
+     "霓虹红反光 #FF2E4D",
+     "机械冷灰 #A8B5B2"
+    ],
+    "items": [
+     {
+      "id": "char_face",
+      "label": "character",
+      "role": "character",
+      "bbox": [
+       0.08,
+       0.04,
+       0.96,
+       0.96
+      ],
+      "caption": "{character_full}"
+     },
+     {
+      "id": "neon_reflect",
+      "label": "object",
+      "role": "object",
+      "bbox": [
+       0.34,
+       0.24,
+       0.56,
+       0.76
+      ],
+      "caption": "聚焦于双眸的特写区域，瞳孔中清晰倒映着微小的红色霓虹光斑，眼角与睫毛细腻清晰。"
+     },
+     {
+      "id": "dark_bg",
+      "label": "object",
+      "role": "scene",
+      "bbox": [
+       0.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      "caption": "{scene}"
+     }
+    ]
+   }
+  },
+  {
+   "id": "moss_neon_rain_umbrella",
+   "civitai_id": 147907283,
+   "source_url": "https://civitai.red/images/147907283",
+   "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/ac088a54-a6e6-4580-a8f6-370f91638cac/original=true/ac088a54-a6e6-4580-a8f6-370f91638cac.jpeg",
+   "reactions": 535,
+   "base_model": "MOSS Image (Base) + anime-moss-image V2.0",
+   "title": "NEON RAIN UMBRELLA",
+   "zh": "霓虹夜雨透明伞",
+   "branch": "moss_scene",
+   "aspect": "portrait",
+   "ratio": "2:3",
+   "shot": "近景",
+   "outfit_scope": "upper",
+   "series": "cyber_retro",
+   "genre": "urban",
+   "tags": [
+    "exterior",
+    "night",
+    "street",
+    "cyberpunk"
+   ],
+   "character": "",
+   "style": "Late-1980s and mid-1990s Japanese theatrical cyberpunk anime reimagined as a high-fashion editorial magazine cover: dense hand-inked cel animation detail, hard-edged cel shading with crisp highlight shapes, crushed inky blacks, and softly blooming neon speculars.",
+   "composition": "Close-up vertical editorial portrait framing, elongated elegant proportions, shallow depth of field.",
+   "pose_action": "{char} stands poised in heavy night rain beneath a clear umbrella, holding the glowing shaft gracefully with a cool, dreamy, electric expression.",
+   "scene": "Heavy rain at night on a bustling neon cyberpunk city street; raindrops stream down the clear umbrella canopy and drip from its rim, which glows with thin bands of neon pink and cyan light. Behind {char}, the busy neon street dissolves into soft blurred bokeh circles of light.",
+   "lighting": "Illuminated solely by pink and cyan neon light radiating downward from the umbrella rim and shaft, casting sculpted rim lighting, glossy wet highlights on skin and fabric, glittering rain streaks, and deep navy-black inky shadows.",
+   "default_character": "A young woman with an asymmetric haircut with one side shaved and the long side dyed electric blue, dark plum lipstick, and a small silver ear cuff.",
+   "default_outfit": "A glossy black vinyl raincoat buttoned high to the throat, catching pink and cyan neon reflections.",
+   "quality": "High-fashion anime editorial key visual, strictly controlled night-navy, neon-pink, and cyan palette, crisp cel linework.",
+   "raw": "A striking image in a late-1980s and mid-1990s Japanese theatrical cyberpunk anime style reimagined as a modern fashion editorial, tall vertical frame: dense hand-inked cel animation detail, hard-edged cel shading with crisp highlight shapes, crushed inky blacks and deep shadows, glowing highlights that bloom softly, light that comes only from neon, sculpted rim lighting, rain-slicked surfaces that mirror the light, elongated elegant proportions, a strictly limited palette, and the poise of a high-fashion magazine cover. A close-up of a young woman standing in heavy rain at night under a clear umbrella whose rim and shaft glow with thin bands of neon light in pink and cyan, the glow lighting her face from above, raindrops streaming down the clear canopy and dripping from its glowing edge. Behind her, a busy neon street dissolves into soft blurred circles of light. Light: pink and cyan neon glow from the umbrella above her, glossy highlights on the vinyl and her lips, glittering rain, and inky shadows. The mood is cool, dreamy and electric, carrying her own little sky through the rain.",
+   "zh_slots": {
+    "meta": [
+     "80至90年代赛博剧场版",
+     "时尚杂志封面",
+     "雨夜霓虹",
+     "发光透明雨伞"
+    ],
+    "style": "80年代末至90年代中期日本剧场版赛博朋克动漫风，融合现代高级时尚杂志封面质感：精致手绘赛璐珞线稿、硬朗明暗交界、深邃浓黑阴影与柔和绽放的霓虹光晕。",
+    "composition": "竖屏近景编辑风构图，修长优雅的身形比例与浅景深虚化背景。",
+    "pose_action": "{char}立于倾盆夜雨中，手持一把伞骨与伞沿泛着粉青霓虹微光的透明雨伞，神情清冷而迷离。",
+    "scene": "深夜大雨中的繁华赛博霓虹街头，晶莹雨滴顺着透明伞面滑落并从发光伞沿滴下；{char}身后熙攘的霓虹街道化作柔和梦幻的圆形光斑虚化背景。",
+    "lighting": "光线完全来自头顶透明雨伞散发的粉红与青色霓虹光，自上而下勾勒出精致轮廓光，湿润的发丝、衣料与雨滴闪烁光泽，暗部沉入深海夜蓝与浓黑阴影。",
+    "default_character": "一位造型前卫的年轻二次元女性，一侧剃短、另一侧垂落电光蓝长发，佩戴小巧银色耳骨夹。",
+    "default_outfit": "一件扣至领口的亮面黑色漆皮雨衣，表面映出粉红与青色霓虹反光。",
+    "quality": "高级时尚动漫杂志封面质感，严格控制夜蓝、霓虹粉、霓虹青限定色盘，线稿利落。"
+   },
+   "layout": {
+    "canvas": "single",
+    "palette": [
+     "夜幕深蓝 #0A1024",
+     "霓虹粉 #FF4AA8",
+     "霓虹青 #2AE0F0",
+     "漆皮黑 #0C0C10"
+    ],
+    "items": [
+     {
+      "id": "umbrella",
+      "label": "object",
+      "role": "object",
+      "bbox": [
+       0.0,
+       0.02,
+       0.38,
+       0.98
+      ],
+      "caption": "人物头顶撑开的透明雨伞，伞沿与伞骨泛着纤细的霓虹粉与霓虹青光带，晶莹雨滴顺着伞面滑落滴下。"
+     },
+     {
+      "id": "char_main",
+      "label": "character",
+      "role": "character",
+      "bbox": [
+       0.18,
+       0.08,
+       0.98,
+       0.92
+      ],
+      "caption": "{character_full}"
+     },
+     {
+      "id": "neon_street",
+      "label": "object",
+      "role": "scene",
+      "bbox": [
+       0.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      "caption": "身后深夜大雨中的繁华霓虹街道，化作层次丰富的粉青色柔和圆形光斑与细密雨丝。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "moss_sakura_suburban_hill",
+   "civitai_id": 146017605,
+   "source_url": "https://civitai.red/images/146017605",
+   "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/6f84e34a-8639-4d02-be3e-99eaf2309544/original=true/00055-4040751484.jpeg",
+   "reactions": 518,
+   "base_model": "MOSS Image (SFT)",
+   "title": "SAKURA SUBURBAN HILL",
+   "zh": "樱花坡道微风",
+   "branch": "moss_scene",
+   "aspect": "portrait",
+   "ratio": "2:3",
+   "shot": "远景",
+   "outfit_scope": "full",
+   "series": "cinema_daily",
+   "genre": "daily",
+   "tags": [
+    "exterior",
+    "day",
+    "street",
+    "season",
+    "nature"
+   ],
+   "character": "",
+   "style": "Refined Japanese theatrical digital anime illustration with luminous Makoto Shinkai-esque daylight atmosphere, delicate linework, and a subtle warm-pink film tint with gentle vignette.",
+   "composition": "Far wide vertical shot with {char} positioned on the left third of the canvas, creating expansive spring breathing room across the sunlit downhill street.",
+   "pose_action": "{char} walks downhill along the sidewalk, facing slightly to the right and looking softly away from the viewer with parted lips, raising one hand behind her head to tame her windblown hair as the spring breeze sweeps her hair and garments aside.",
+   "scene": "A quiet Japanese suburban hillside street lined by a tall concrete retaining wall towering beside the sidewalk, with lush blooming sakura cherry blossom trees leaning over from above the wall. Countless pink sakura petals drift across the frame, with foreground petals larger and softly blurred in perspective, and {char}'s shadow stretching across the sunlit pavement.",
+   "lighting": "Warm afternoon sunbeams filtering through the sakura branches on the left, creating a dreamy circular lens flare gently washing over {char}, soft rim highlights along her hair and shoulders, and clear spring daylight shadows.",
+   "default_character": "A tall slender young anime woman with long straight black hair, blunt bangs, and red eyes.",
+   "default_outfit": "A Japanese high school uniform consisting of a long-sleeve white blouse under a beige knit vest, red string bowtie, blue plaid pleated skirt, and a schoolbag slung over one shoulder.",
+   "quality": "Emotional anime feature film still, crisp environmental perspective, rich floating petal depth.",
+   "raw": "Digital anime-style illustration of a young woman with long, straight black hair and red eyes. a girl walking down hill on sidewalk beside wall tall over her with sakara tree on ground above the wall in japanese suburban street. She is tall slender build with medium breasts, long black hair with blunt bangs and red eyes. She is wearing japanese highschool uniform long sleeve white blouse under beige vest with red string bowtie and blue plaid pleated skirt. holding schoolbag on one shoulder. She is facing slightly to the right, looking slightly away from viewer. She is adjusting her hair with one hair behind her head while wind blowing her hair and her clothing flowing aside.she is parted her lips The composition is a far wide shot, with the girl in the left side of the whole canvas. sakura petals falling and flow everywhere some are close to viewer look bigger in viewer perspective. light rays pass sakura on left tree create circular lens flare over the girl. her shadow lay on street screen slightly warm pink tint with vignette",
+   "zh_slots": {
+    "meta": [
+     "日式剧场版动画",
+     "樱花坡道",
+     "春日微风",
+     "远景电影感"
+    ],
+    "style": "精致日式剧场版数字动漫插画，充满通透温暖的春日电影光影氛围，细腻线稿与柔和暖粉胶片色调及轻微暗角。",
+    "composition": "竖屏远景大构图，{char}位于画面偏左三分之一处，右侧留出开阔的春日坡道与飘樱空间。",
+    "pose_action": "{char}沿坡道人行道向下缓步走去，身体微向右转、轻偏视线望向远方，微启双唇，抬起一只手轻捋被春风吹起的发丝，发梢与衣摆随风轻扬。",
+    "scene": "安静的日本郊外坡道街道，人行道一侧是高于头顶的浅色混凝土护墙，墙上探出繁茂盛开的粉白樱花树；无数樱花花瓣漫天飘落，前景花瓣更大且带景深虚化，{char}的影子斜斜投在阳光洒满的路面上。",
+    "lighting": "温暖的午后阳光穿过左侧樱花枝叶洒下，在{char}身旁形成梦幻的圆形镜头光晕，发丝与肩头泛起柔和金粉轮廓光，地面光影清澈通透。",
+    "default_character": "一位高挑纤细的二次元少女，黑长直配齐刘海与红色眼眸。",
+    "default_outfit": "日式高中制服：白色长袖衬衫外搭米色针织马甲、红色细领结与蓝色格纹百褶裙，单肩挎着书包。",
+    "quality": "抒情动漫电影静帧质感，空间透视精准，飘落花瓣层次丰富。"
+   },
+   "layout": {
+    "canvas": "single",
+    "palette": [
+     "樱花粉 #F8C8D4",
+     "春日晴空蓝 #B5D6F2",
+     "暖阳金 #FFE6B3",
+     "浅灰石墙 #D5D2CC"
+    ],
+    "items": [
+     {
+      "id": "sakura_canopy",
+      "label": "object",
+      "role": "object",
+      "bbox": [
+       0.0,
+       0.0,
+       0.44,
+       0.96
+      ],
+      "caption": "高墙上方探出的繁茂盛开樱花树冠，暖阳穿透枝叶形成梦幻圆形镜头光晕，漫天樱花花瓣随风飘洒。"
+     },
+     {
+      "id": "char_main",
+      "label": "character",
+      "role": "character",
+      "bbox": [
+       0.28,
+       0.1,
+       0.92,
+       0.56
+      ],
+      "caption": "{character_full}"
+     },
+     {
+      "id": "hill_street",
+      "label": "object",
+      "role": "scene",
+      "bbox": [
+       0.22,
+       0.0,
+       1.0,
+       1.0
+      ],
+      "caption": "安静的日式郊外下坡街道与高大石墙，阳光将人物长影投射在干净的人行道上，前景飘过柔和虚化的樱花花瓣。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "moss_snow_resort_jump",
+   "civitai_id": 145922739,
+   "source_url": "https://civitai.red/images/145922739",
+   "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/857a9394-650a-4443-9cfe-ddafa9f0f368/original=true/20260604201037625684_edited.jpeg",
+   "reactions": 332,
+   "base_model": "MOSS Image (SFT)",
+   "title": "ALPINE SNOWBOARD JUMP",
+   "zh": "雪场凌空跃起",
+   "branch": "moss_scene",
+   "aspect": "portrait",
+   "ratio": "2:3",
+   "shot": "远景",
+   "outfit_scope": "full",
+   "series": "cinema_daily",
+   "genre": "nature",
+   "tags": [
+    "exterior",
+    "day",
+    "nature",
+    "season"
+   ],
+   "character": "",
+   "style": "High-budget modern anime feature film aesthetic, crisp cel shading blended with painterly alpine scenery, subsurface scattering on snow and skin, intricate environmental detail.",
+   "composition": "Dynamic low-angle cinematic action shot capturing {char} suspended mid-air with dramatic alpine depth of field.",
+   "pose_action": "{char} leaps high off a snow ridge on a snowboard, floating weightlessly in mid-air in an energetic, joyful dynamic pose, hair and clothing trailing against the rushing winter wind.",
+   "scene": "A sun-drenched alpine ski resort surrounded by powdery snow slopes, distant pine forests, jagged snow-capped mountain peaks, ski lifts, and sparkling powder snow spraying into the crisp blue winter sky.",
+   "lighting": "Bright natural alpine sunlight, crisp high-altitude shadows, sparkling sunlit snow crystals, cool sky bounce light, and luminous rim light outlining {char} against the mountain backdrop.",
+   "default_character": "An athletic anime girl with bright red eyes, wearing a red hair ribbon and red headband.",
+   "default_outfit": "A stylish winter snowboarding jacket, insulated snow pants, gloves, and boots strapped to a sleek snowboard.",
+   "quality": "Masterpiece cinematic anime action composition, ultra-detailed snow particles, crisp focus.",
+   "raw": "masterpiece,best quality, absurdres, anime style, cinematic lighting, natural shadow, very aesthetic, highest detail, detailed background, intricate scenery, depth of field, insane details, intricate, subsurface scattering, 1girl, kaela kovalskia, red eyes, red hair ribbon, red headband, jacket, snowboard, snowboarding, jumping, floating, outdoors, snow, ski resort, cinematic composition,",
+   "zh_slots": {
+    "meta": [
+     "高规格动画电影",
+     "高山雪场",
+     "凌空跃起",
+     "动感低角度"
+    ],
+    "style": "高预算现代动画电影画质，利落赛璐珞人物刻画融合油画质感的高山雪景，细腻次表面散射与丰富环境细节。",
+    "composition": "极具冲击力的低角度仰拍动感构图，定格{char}凌空跃起于雪坡之上的瞬间，背景呈高山景深延展。",
+    "pose_action": "{char}脚踏滑雪板从雪坡高高跃起，轻盈舒展地悬浮在半空中，神情明朗雀跃，发丝与衣角在迎面疾风中飞扬。",
+    "scene": "阳光明媚的高山滑雪度假胜地，四周是洁白粉雪坡道、远处的松林、巍峨的雪山群峰与缆车，空中飞溅起晶莹剔透的雪雾碎粒，头顶是澄澈湛蓝的冬日晴空。",
+    "lighting": "明亮清冽的高原自然阳光，雪面折射出通透冷蓝环境光，飞溅雪晶闪耀微光，明亮轮廓光将{char}清晰勾勒于蓝天雪峰之前。",
+    "default_character": "一位充满活力的二次元少女，亮红色眼眸，系着红色发带与头带。",
+    "default_outfit": "时尚冬日滑雪夹克、保暖滑雪裤、手套与固定在流线型滑雪板上的雪靴。",
+    "quality": "电影级动感动漫构图，飞雪粒子清晰细腻，焦点锐利。"
+   },
+   "layout": {
+    "canvas": "single",
+    "palette": [
+     "冬日晴空蓝 #4FA3E3",
+     "粉雪纯白 #F5F9FC",
+     "冷影冰蓝 #A7C7E7",
+     "暖阳高光 #FFF4D6"
+    ],
+    "items": [
+     {
+      "id": "char_jump",
+      "label": "character",
+      "role": "character",
+      "bbox": [
+       0.16,
+       0.14,
+       0.8,
+       0.86
+      ],
+      "caption": "{character_full}"
+     },
+     {
+      "id": "snow_spray",
+      "label": "object",
+      "role": "object",
+      "bbox": [
+       0.64,
+       0.04,
+       1.0,
+       0.96
+      ],
+      "caption": "脚下陡峭洁白的雪坡与腾空溅起的晶莹雪雾碎粒，带出强烈动感与速度线条。"
+     },
+     {
+      "id": "alpine_bg",
+      "label": "object",
+      "role": "scene",
+      "bbox": [
+       0.0,
+       0.0,
+       0.72,
+       1.0
+      ],
+      "caption": "澄澈湛蓝的冬日晴空、远处连绵的雪山群峰、松林与高山滑雪场缆车。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "moss_sunlit_wisteria_parasol",
+   "civitai_id": 149450755,
+   "source_url": "https://civitai.red/images/149450755",
+   "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/d64e2d61-f919-4aac-b7f6-2317933282c0/original=true/d64e2d61-f919-4aac-b7f6-2317933282c0.jpeg",
+   "reactions": 200,
+   "base_model": "MOSS Image (SFT)",
+   "title": "WISTERIA GARDEN PARASOL",
+   "zh": "紫藤花海执伞",
+   "branch": "moss_scene",
+   "aspect": "portrait",
+   "ratio": "2:3",
+   "shot": "中景",
+   "outfit_scope": "full",
+   "series": "oriental_art",
+   "genre": "fantasy",
+   "tags": [
+    "exterior",
+    "day",
+    "nature",
+    "season"
+   ],
+   "character": "",
+   "style": "Breathtaking, serene high-end anime illustration with luminous painterly botanical detail, soft anime shadow gradients, delicate subsurface scattering, and ambient occlusion.",
+   "composition": "Graceful cinematic vertical medium-full composition framed by softly blurred foreground wisteria branches and dreamy bokeh.",
+   "pose_action": "{char} stands gracefully amid the blossoms, holding a delicate traditional parasol over one shoulder and looking toward the viewer with a gentle, serene, slightly enigmatic smile.",
+   "scene": "A vast, sunlit wisteria garden where vibrant cascading purple and lavender wisteria flowers form an overarching lush canopy, with petals gently drifting through the warm air and wooden garden trellises receding into misty sunlit depth.",
+   "lighting": "Bright golden-white sunlight filtering through the dense wisteria canopy, casting intricate dappled floral shadows across {char}'s face and garments, accented by volumetric light rays and a glowing sunlit rim light.",
+   "default_character": "A graceful anime woman with purple hair, butterfly hair ornament, and luminous purple eyes.",
+   "default_outfit": "A patterned traditional Japanese haori worn over a dark tailored uniform.",
+   "quality": "Ultra-detailed cinematic anime illustration, luminous floral atmosphere, delicate depth of field.",
+   "raw": "A breathtaking, serene high-end anime illustration of Shinobu Kocho standing gracefully in a vast, sunlit wisteria garden. She holds a delicate purple parasol, looking at the viewer with a gentle, enigmatic smile. The vibrant, blooming wisteria flowers create a lush canopy, with bright sunlight filtering through the branches, casting beautiful, complex dappled shadows across her face and uniform. Cinematic photography, realistic environment, beautiful environmental details, glowing rim light, soft anime shadow gradients, subsurface scattering, ambient occlusion, floating petals, volumetric light rays, cinematic composition, depth of field, blurred foreground wisteria branches, bokeh",
+   "zh_slots": {
+    "meta": [
+     "唯美东方动漫",
+     "紫藤花海",
+     "油纸阳伞",
+     "斑驳树影"
+    ],
+    "style": "令人屏息的静谧高端动漫插画，融合通透唯美的植物手绘质感、柔和日系阴影渐变、细腻肌肤次表面散射与自然环境光遮蔽。",
+    "composition": "优雅的竖屏中景电影感构图，前景以柔和虚化的垂落紫藤花枝形成天然画框与梦幻散景。",
+    "pose_action": "{char}亭亭玉立于花海之中，单手轻执一把雅致传统阳伞倚于肩头，回眸望向镜头，唇角含着温柔而略带神秘的微笑。",
+    "scene": "广袤沐浴在阳光下的紫藤花园，繁盛垂落的紫罗兰与淡紫藤花编织出漫天梦幻花棚，花瓣在暖风中缓缓飘落，木质花架向远方雾气氤氲的日光深处延伸。",
+    "lighting": "明亮的金白日光透过层层紫藤花串洒下，在{char}的脸庞与衣袂上投射出细腻斑驳的花影，伴随柔和的丁达尔体积光束与发梢发光轮廓光。",
+    "default_character": "一位温婉典雅的二次元女性，紫色秀发配蝴蝶发饰与澄澈紫眸。",
+    "default_outfit": "精致花纹日式羽织外搭深色修身制服。",
+    "quality": "极致细腻的电影级唯美动漫插画，花海氛围通透梦幻，景深层次迷人。"
+   },
+   "layout": {
+    "canvas": "single",
+    "palette": [
+     "紫藤花紫 #9B6DD6",
+     "淡薰衣草 #D8C2F8",
+     "斑驳暖阳 #FFF3D1",
+     "深枝影 #2B1F3D"
+    ],
+    "items": [
+     {
+      "id": "wisteria_top",
+      "label": "object",
+      "role": "object",
+      "bbox": [
+       0.0,
+       0.0,
+       0.42,
+       1.0
+      ],
+      "caption": "如瀑布般繁茂垂落的紫色与淡紫色紫藤花棚，明亮日光透过花串洒下丁达尔光束与飘落花瓣。"
+     },
+     {
+      "id": "char_parasol",
+      "label": "character",
+      "role": "character",
+      "bbox": [
+       0.16,
+       0.14,
+       0.96,
+       0.86
+      ],
+      "caption": "{character_full}"
+     },
+     {
+      "id": "garden_bg",
+      "label": "object",
+      "role": "scene",
+      "bbox": [
+       0.28,
+       0.0,
+       1.0,
+       1.0
+      ],
+      "caption": "沐浴在暖阳中的梦幻紫藤花园深处与前景柔和虚化的紫藤花枝散景。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "moss_makie_lacquer_moon",
+   "civitai_id": 147568188,
+   "source_url": "https://civitai.red/images/147568188",
+   "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/d789f370-e6a1-4194-acc0-dcbab235434a/original=true/2026-11-01-063301__0.jpeg",
+   "reactions": 450,
+   "base_model": "MOSS Image (Base) + clarity-moss-image",
+   "title": "MAKIE LACQUER MOON",
+   "zh": "黑漆莳绘金浪月",
+   "branch": "moss_scene",
+   "aspect": "portrait",
+   "ratio": "2:3",
+   "shot": "远景",
+   "outfit_scope": "full",
+   "series": "oriental_art",
+   "genre": "fantasy",
+   "tags": [
+    "exterior",
+    "night",
+    "nature"
+   ],
+   "character": "",
+   "style": "Elegant surreal fashion illustration in the manner of traditional Japanese maki-e lacquerware: painted in raised gold and silver powder, thin gold leaf, iridescent mother-of-pearl inlays, and a single accent of vermilion lacquer on a deep glossy black lacquer ground.",
+   "composition": "Tall vertical museum-grade art plate with generous empty glossy black negative space, elongated graceful silhouette positioned slightly right of center beneath an oversized upper-left moon.",
+   "pose_action": "{char} stands poised and serene with eyes gently lowered, her long hair streaming dramatically behind her and transforming seamlessly into curling golden wave lines.",
+   "scene": "A surreal black lacquer sea drawn as rhythmic rows of fine curling gold wave lines beneath {char}'s feet, while a large full moon inlaid with iridescent mother-of-pearl hangs high above, surrounded by fine sprinkled gold dust drifting and fading into the deep black void.",
+   "lighting": "Deep glossy lacquer sheen with soft specular reflections, luminous metallic gold-leaf linework, gentle pearlescent glow from the mother-of-pearl moon, and rich velvety black shadow gradients.",
+   "default_character": "A strikingly beautiful, tall and slender adult anime woman with an elongated elegant silhouette and refined features.",
+   "default_outfit": "A long flowing black silk robe patterned with delicate small gold cranes and secured by a vivid vermilion sash.",
+   "quality": "Luxury Japanese maki-e fine art illustration, razor-sharp gold linework, poetic negative space.",
+   "raw": "An elegant surreal fashion illustration in the manner of Japanese maki-e lacquerware, painted in raised gold and silver powder, thin gold leaf, flecks of mother-of-pearl and a single accent of vermilion lacquer on a deep, glossy black lacquer ground. A strikingly beautiful, very tall and slender adult woman of twenty-eight with an elongated elegant silhouette and a refined anime-style face, her eyes lowered, stands on a black sea drawn as rows of fine curling gold wave lines. She wears a long black robe patterned with small gold cranes and a vermilion sash. Her very long hair streams out behind her and turns into the curling gold waves themselves. A large full moon of iridescent mother-of-pearl hangs above, and fine gold dust drifts around it and fades into the black. The surface is glossy and deep, with soft reflections on the lacquer, delicate precise gold linework, gradients of sprinkled gold dust fading into the black, and a lot of empty black space.",
+   "zh_slots": {
+    "meta": [
+     "日本莳绘漆画",
+     "黑漆金粉",
+     "螺钿满月",
+     "超现实东方美学"
+    ],
+    "style": "仿日本传统莳绘漆器工艺的优雅超现实艺术插画：以深邃润泽的黑漆为底，运用立体金银泥、纤薄金箔、虹彩螺钿镶嵌与一抹朱漆点缀。",
+    "composition": "馆藏级竖屏艺术版画构图，保留大量深邃黑漆留白；{char}以修长优雅的身姿立于画面偏右，左上方高悬硕大螺钿满月。",
+    "pose_action": "{char}姿态端庄静谧、微垂眼帘，长发如流云般向身后飘散，并在发梢自然化作翻卷的金色海浪线条。",
+    "scene": "{char}脚下是由细密翻卷金线勾勒而成的漆黑海面，上方高悬一轮以虹彩螺钿镶嵌而成的硕大满月，细碎金粉如星尘般环绕满月飘散并渐隐于漆黑虚空。",
+    "lighting": "深邃润泽的黑漆镜面泛起柔和反光，纤细金箔线稿闪烁华贵金属光泽，螺钿满月散发温润珍珠虹彩，整体明暗高级克制。",
+    "default_character": "一位身形修长优雅、五官精致的二次元成熟女性。",
+    "default_outfit": "一袭绣有细密金鹤纹样的长款黑丝礼袍，腰间系着醒目的朱红色宽腰带。",
+    "quality": "奢华日本莳绘艺术插画，金线精准锐利，负空间留白极富诗意。"
+   },
+   "layout": {
+    "canvas": "single",
+    "palette": [
+     "深黑漆面 #08080A",
+     "莳绘金粉 #E3B857",
+     "螺钿珍珠白 #EAE6DF",
+     "朱漆红 #C8382B"
+    ],
+    "items": [
+     {
+      "id": "pearl_moon",
+      "label": "object",
+      "role": "object",
+      "bbox": [
+       0.03,
+       0.08,
+       0.31,
+       0.5
+      ],
+      "caption": "一轮以虹彩螺钿镶嵌而成的硕大满月，周围飘散着渐隐入黑漆背景的细碎金粉。"
+     },
+     {
+      "id": "char_main",
+      "label": "character",
+      "role": "character",
+      "bbox": [
+       0.24,
+       0.46,
+       0.88,
+       0.84
+      ],
+      "caption": "{character_full}"
+     },
+     {
+      "id": "hair_waves",
+      "label": "object",
+      "role": "object",
+      "bbox": [
+       0.36,
+       0.02,
+       0.84,
+       0.56
+      ],
+      "caption": "向左侧飘散流淌的金色波纹发丝与飘带，自然过渡融化为翻卷的细密金线海浪。"
+     },
+     {
+      "id": "gold_sea",
+      "label": "object",
+      "role": "scene",
+      "bbox": [
+       0.76,
+       0.0,
+       1.0,
+       1.0
+      ],
+      "caption": "深邃黑漆海面，以整齐细密的翻卷金粉浪纹线条绘制。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "moss_chassis_throne_mono",
+   "civitai_id": 147520280,
+   "source_url": "https://civitai.red/images/147520280",
+   "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/06241044-1a9d-44e8-8322-6436ef2caada/original=true/2026-10-31-201218__0.jpeg",
+   "reactions": 420,
+   "base_model": "MOSS Image (Base) + anime-moss-image V2.0",
+   "title": "CHASSIS THRONE MONO",
+   "zh": "黑白义体废墟王座",
+   "branch": "moss_scene",
+   "aspect": "portrait",
+   "ratio": "2:3",
+   "shot": "远景",
+   "outfit_scope": "full",
+   "series": "cyber_retro",
+   "genre": "industrial",
+   "tags": [
+    "interior",
+    "night",
+    "sitting",
+    "cyberpunk"
+   ],
+   "character": "",
+   "style": "1990s 2D cel-shaded anime artwork with extreme two-value high-contrast lighting, large flat black ink masses, blown-out halating white highlights, subtle halftone screentone, heavy film grain, and a near-monochrome black-and-cream palette with a single glacier-blue accent.",
+   "composition": "Dramatic towering vertical graphic composition looking slightly up toward a throned silhouette atop a dark pyramidal heap.",
+   "pose_action": "{char} sits high atop the mound with boots braced firmly on the debris below, leaning forward with elbows resting on her knees and looking straight down at the viewer with a flat, commanding, steady gaze.",
+   "scene": "A heaped mound of hollow mechanical android chassis shells tangled together beneath {char}, dense with open ports, panel seams, and severed cables picked out in quick crisp white ink scratches, surrounded by a vast pitch-black void. Deep within the pile, a single glacier-blue indicator lamp remains alive, halating faintly up through the gaps.",
+   "lighting": "A harsh, blinding white overhead spotlight from far above burns the crown of {char}'s head, shoulders, shins, and the topmost metallic edges into pure halating cream-white, while the lower depths of the heap and entire background drop into pure flat black ink.",
+   "default_character": "A striking adult anime woman with large expressive eyes drawn with heavy black lashes and sharp white catchlights, solid ink-mass hair with ragged graphic edges.",
+   "default_outfit": "A pale hooded technical jacket layered over a dark top, shorts, and heavy combat boots.",
+   "quality": "Graphic 90s OVA key visual, blown-out chiaroscuro contrast, throned iconic silhouette.",
+   "raw": "anime screenshot, 2D cel shaded illustration, 1990s anime cel artwork, extreme two-value lighting, large flat black ink shapes, blown-out halating highlights, halftone screentone, heavy grain, high contrast, high resolution. A adult woman sits high on a heaped mound of empty chassis shells, each one a hollow copy of her own body, their arms and blank faces tangled together beneath her. Her boots are braced on two of their shoulders and she leans forward with her elbows on her knees, looking straight down at the viewer with a flat, steady gaze. A hard white light from far above burns the crown of her head, her shoulders, her shins and the upturned faces of the topmost shells to pure white, while the depths of the heap and the whole space around it fall to flat black with no detail. She wears a pale hooded jacket over a dark top and shorts. Her eyes are drawn large with heavy black lashes and one sharp white highlight in each, her nose two fine lines, her mouth a single small stroke, her hair a solid ink mass with torn ragged edges. The hollow shells are dense with open ports, seams and severed cables picked out in quick white scratches, and one blue lamp still alive deep in the pile halates up through the gaps. Near-monochrome black and cream with one glacier blue accent. Graphic, blown out, throned.",
+   "zh_slots": {
+    "meta": [
+     "90年代黑白赛璐珞",
+     "极端双值光影",
+     "机械废墟王座",
+     "高反差版画感"
+    ],
+    "style": "1990年代2D赛璐珞动漫美术风格，极端黑白双值高反差光影、大面积纯黑墨块、强曝光晕染高光、网点纸质感与粗颗粒胶片；近单色黑与奶白配色中仅藏一抹冰蓝微光。",
+    "composition": "极具压迫感的竖屏仰视版画构图，将{char}高高塑造成端坐于暗色金字塔形机械废墟之巅的王座剪影。",
+    "pose_action": "{char}高坐于机械残骸堆顶，双靴稳踩在下方残骸之上，身体前倾、双肘抵膝，居高临下以冷静淡漠而充满掌控感的目光直视镜头。",
+    "scene": "{char}身下是由无数空心机械人偶躯壳纠缠堆叠而成的废墟高台，密布敞开的接口、接缝与断裂线缆，以利落的白色刮擦线条勾勒；废墟深处仍有一盏冰蓝色指示灯微弱亮着，透过缝隙渗出冷冽光晕，四周是纯粹无尽的漆黑虚空。",
+    "lighting": "来自正上方极高处的刺眼纯白强顶光，将{char}的发顶、双肩、小腿以及最上层残骸边缘直接打成过曝奶白，下方残骸深处与整个背景彻底沉入毫无杂色的纯黑墨块。",
+    "default_character": "一位气场冷峻的二次元女性，眼睫浓黑锐利、眼中点缀锋利白色高光，发丝如撕裂边缘的浓黑墨块。",
+    "default_outfit": "浅色连帽机能夹克内搭深色上衣、短裤与厚底战斗靴。",
+    "quality": "90年代经典OVA剧场版主视觉质感，极具冲击力的黑白明暗对比与王座剪影。"
+   },
+   "layout": {
+    "canvas": "single",
+    "palette": [
+     "纯黑墨块 #050506",
+     "过曝奶白 #F4EFE6",
+     "冰蓝微光 #38B6FF"
+    ],
+    "items": [
+     {
+      "id": "char_throne",
+      "label": "character",
+      "role": "character",
+      "bbox": [
+       0.1,
+       0.16,
+       0.68,
+       0.84
+      ],
+      "caption": "{character_full}"
+     },
+     {
+      "id": "chassis_mound",
+      "label": "object",
+      "role": "scene",
+      "bbox": [
+       0.54,
+       0.0,
+       1.0,
+       1.0
+      ],
+      "caption": "密布接口、接缝与断裂线缆的空心机械残骸高堆，以白色刮擦线条勾勒，深处缝隙透出一抹冰蓝色微光。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "moss_bijinga_sakura_snow",
+   "civitai_id": 147446594,
+   "source_url": "https://civitai.red/images/147446594",
+   "image_url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/702fb68a-12ff-4e36-91f5-9e12b4fc3961/original=true/03581-2060464770.jpeg",
+   "reactions": 380,
+   "base_model": "MOSS Image (SFT) + Nippon LoRA",
+   "title": "BIJIN-GA SAKURA SNOW",
+   "zh": "浮世美人樱雪图",
+   "branch": "moss_scene",
+   "aspect": "portrait",
+   "ratio": "3:4",
+   "shot": "近景",
+   "outfit_scope": "upper",
+   "series": "oriental_art",
+   "genre": "fantasy",
+   "tags": [
+    "exterior",
+    "day",
+    "season",
+    "nature"
+   ],
+   "character": "",
+   "style": "Ethereal Japanese bijin-ga and ukiyo-e inspired luxury illustration featuring delicate hand-drawn sumi ink outlines, muted pastel mineral pigments, and subtle translucent watercolor paper textures.",
+   "composition": "Graceful three-quarter vertical portrait with sophisticated traditional Japanese woodblock negative space and balanced diagonal flow.",
+   "pose_action": "{char} turns gently in a poised three-quarter stance with a soft, wistful, serene expression, delicate pale porcelain skin and refined eyelashes rendered in fine ink.",
+   "scene": "An airy, poetic warm-gray parchment-toned backdrop filled with delicate pale pink cherry blossom petals and weightless snowflakes drifting slowly across the frame.",
+   "lighting": "Soft diffused overcast gallery daylight with gentle pastel tonal transitions, delicate golden metallic shimmer on accessories, and zero harsh shadows.",
+   "default_character": "An ethereal anime beauty with pastel pink hair styled in an elaborate traditional updo adorned with delicate golden floral kanzashi and luminous ruby eyes.",
+   "default_outfit": "An elegant ivory and black silk kimono decorated with delicate pale pink cherry blossom embroidery.",
+   "quality": "Museum-grade modern ukiyo-e anime illustration, refined ink linework, tranquil pastel harmony.",
+   "raw": "An ethereal Japanese bijin-ga inspired portrait of Mori Calliope from Hololive, beautiful pastel pink hair styled in a traditional elaborate oiran updo, delicate golden floral kanzashi, ruby eyes, pale porcelain skin, soft wistful expression, elegant ivory and black silk kimono decorated with pale pink cherry blossoms, airy petals and snow drifting through a warm gray background, graceful three-quarter portrait, sophisticated ukiyo-e composition, delicate hand-drawn ink outlines, muted pastel palette, subtle watercolor textures, luxurious Japanese illustration, vertical artwork.",
+   "zh_slots": {
+    "meta": [
+     "浮世绘美人画",
+     "水墨淡彩",
+     "樱雪纷飞",
+     "高级日系插画"
+    ],
+    "style": "空灵雅致的日本浮世绘美人画风现代奢华插画，细腻手绘墨线勾勒、柔和淡雅的矿物粉彩色盘与通透和纸水彩肌理。",
+    "composition": "端庄优美的竖屏四分之三侧面近景肖像，讲究传统木版画留白与斜向流动节奏。",
+    "pose_action": "{char}优雅微侧转身，面容温润如瓷、眼神流露淡淡愁绪与宁静美感，睫毛与发丝以极细墨线精雕细琢。",
+    "scene": "通透诗意的暖灰和纸质感背景，无数淡粉色樱花花瓣与轻盈雪片在画面中缓缓飘落交织。",
+    "lighting": "柔和漫射的画廊级自然散射光，淡雅柔和的色彩过渡，发饰与织物金线泛起温润微光，无生硬重影。",
+    "default_character": "一位气质空灵的二次元美人，淡粉色盘发点缀精致金色花簪与红宝石般眼眸。",
+    "default_outfit": "典雅的象牙白与玄黑真丝和服，织就淡粉色樱花刺绣纹样。",
+    "quality": "博物馆典藏级现代浮世绘动漫插画，精致墨线与宁静淡彩水彩韵味。"
+   },
+   "layout": {
+    "canvas": "single",
+    "palette": [
+     "和纸暖灰 #D9D4CC",
+     "淡樱粉 #F2C6CE",
+     "墨黑 #1E1C21",
+     "淡金 #D4B475"
+    ],
+    "items": [
+     {
+      "id": "char_portrait",
+      "label": "character",
+      "role": "character",
+      "bbox": [
+       0.08,
+       0.12,
+       0.96,
+       0.88
+      ],
+      "caption": "{character_full}"
+     },
+     {
+      "id": "sakura_snow",
+      "label": "object",
+      "role": "scene",
+      "bbox": [
+       0.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      "caption": "暖灰和纸水彩肌理背景，画面中轻盈飘落着淡粉色樱花花瓣与细小雪片。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "moss_ref_front",
+   "source_url": "Comfyui-K2-Editorial/k2s_ref_front",
+   "reactions": 0,
+   "base_model": "MOSS Image",
+   "title": "REF FRONT FULL BODY",
+   "zh": "参考图·正面全身",
+   "branch": "moss_scene",
+   "aspect": "portrait",
+   "ratio": "9:16",
+   "shot": "远景",
+   "outfit_scope": "full",
+   "series": "ref",
+   "genre": "other",
+   "tags": [
+    "interior"
+   ],
+   "ref": "front",
+   "character": "",
+   "style": "Clean production character reference rendering with precise anime linework, flat cel shading with restrained soft gradients, natural skin tone, saturated clean local colors rather than heavy atmospheric grading.",
+   "composition": "Full-body standing front view of a single character, eye-level camera looking straight ahead, perfectly centered and symmetrical in the vertical frame with both feet fully visible inside the canvas.",
+   "pose_action": "{char} faces the camera directly with a neutral calm expression, arms hanging relaxed at her sides with both hands clearly visible, feet together and level on the floor, preserving every canonical identity anchor with production accuracy (exact hair color, length, parting, eye color, eye shape, skin tone, body proportions, and signature accessories).",
+   "scene": "Plain pure white seamless studio background with no environment, no props, no furniture, no floor line, and no gradient or vignette—{char} reads alone in an empty white studio.",
+   "lighting": "Flat, even high-key front studio lighting illuminating face, eyes, nose, mouth, and garments evenly, with one soft contact shadow directly beneath her feet and crisp clean silhouette edges against the white.",
+   "default_character": "A single anime character rendered with clean canonical production design accuracy.",
+   "default_outfit": "Render her canonical outfit design with production accuracy, every seam, edge, trim, and hanging fabric layer clearly separated and crisp against the white.",
+   "quality": "Production character sheet quality, no text, no letters, no logo, no watermark, no signature.",
+   "raw": "vertical 9:16 full body standing front view of one character, eye level camera looking straight ahead, facing the camera directly, arms hanging relaxed at her sides with both hands visible, feet together and level on the floor, both feet visible inside the frame, neutral calm expression, perfectly centered and symmetrical in the frame\n\nplain pure white seamless studio background, flat even high-key lighting from the front, one soft contact shadow directly beneath her feet, a clean crisp silhouette edge against the white, evenly lit face with both eyes, nose and mouth clearly readable\n\npreserve every identity anchor with production accuracy: the exact hair color and length falling in the same parting and the same tips, the exact eye color and eye shape, the same eyebrows, the same skin tone, the same body proportions from shoulder width to leg length, the same small accessories fixed in the same positions\n\nrender her known design with production accuracy, every seam, edge and trim clearly separated from the next, the weight of each layer readable from the way it hangs, colors saturated and clean rather than graded, every edge crisp against the white\n\nclean production reference rendering, precise anime linework, flat cel shading with restrained soft gradients, natural skin color, the background remains empty pure white with no gradient and no vignette, no environment, no props, no furniture, no floor line, the figure reads alone in an empty studio, no text, no letters, no logo, no watermark, no signature",
+   "zh_slots": {
+    "meta": [
+     "人物设定参考图",
+     "正面全身",
+     "纯白无影棚拍",
+     "平光设定稿"
+    ],
+    "style": "干净标准的动画制作级人物设定参考图，精准动漫线稿、平涂赛璐珞上色辅以极克制柔和渐变、自然肤色、饱和干净的固有色。",
+    "composition": "9:16 竖屏正面全身站立设定图，平视镜头正对前方，{char}严格居中对称站立，从头顶到双脚完整落入画面内部。",
+    "pose_action": "{char}正面直视镜头，神情平和自然，双臂自然垂于身侧且双手清晰可见，双脚并拢平踏地面，以动画设定级精度完整锁定发色、发型分缝、瞳色眼型、身材比例与全部标志性配饰。",
+    "scene": "纯粹洁白的无缝棚拍背景，没有任何环境、道具、家具、地平线、渐变或暗角，画面中只有{char}独立清晰呈现。",
+    "lighting": "正面均匀明亮的高调棚拍平光，五官与服装色彩均匀通透，仅在双脚正下方保留一抹柔和接触阴影，人物轮廓在纯白背景前锐利干净。",
+    "default_character": "单一二次元角色，严格遵循动画制作设定精度。",
+    "default_outfit": "按制作设定精度清晰呈现角色服装，每道缝线、衣边、滚边与布料垂坠层次分明干净。",
+    "quality": "专业动画角色设定参考图品质，画面中不出现任何文字、字母、Logo、水印或签名。"
+   },
+   "layout": {
+    "canvas": "single",
+    "palette": [
+     "纯白背景 #FFFFFF",
+     "精准固有色"
+    ],
+    "items": [
+     {
+      "id": "ref_front_full",
+      "label": "character",
+      "role": "character",
+      "bbox": [
+       0.05,
+       0.18,
+       0.95,
+       0.82
+      ],
+      "caption": "正面全身站立标准设定视图，双臂自然下垂、双脚完整可见。{character_full}"
+     },
+     {
+      "id": "studio_bg",
+      "label": "object",
+      "role": "scene",
+      "bbox": [
+       0.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      "caption": "纯粹洁白的无缝棚拍纯白背景，无任何背景道具、杂物、渐变或暗角。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "moss_ref_sheet",
+   "source_url": "Comfyui-K2-Editorial/k2s_ref_sheet",
+   "reactions": 0,
+   "base_model": "MOSS Image",
+   "title": "REF 4-VIEW TURNAROUND",
+   "zh": "参考图·四视图",
+   "branch": "moss_scene",
+   "aspect": "portrait",
+   "ratio": "9:16",
+   "shot": "远景",
+   "outfit_scope": "full",
+   "series": "ref",
+   "genre": "other",
+   "tags": [
+    "interior"
+   ],
+   "ref": "sheet",
+   "character": "",
+   "style": "Clean production character turnaround sheet rendering with precise anime linework, flat cel shading with restrained soft gradients, natural skin tone, and identical saturated local colors across all four panels.",
+   "composition": "A clean two-by-two grid divided by thin light-grey rules on a plain pure-white background, showing the exact same single character repeated in four consistent eye-level views with identical proportions and design: upper-left panel holds a tight front head-and-neck close-up from crown to base of neck; upper-right panel holds a tight side-profile head-and-neck close-up at the same scale; lower-left panel holds a full-height front view with both feet visible; lower-right panel holds a full-height rear view with both feet visible at the exact same scale and ground line.",
+   "pose_action": "In every panel, {char} maintains a neutral calm expression with arms relaxed at her sides and no overlap between panels; the side profile clearly shows the nose line and jawline, the rear view shows the back of her hair and outfit accurately, preserving every canonical identity anchor identically across all four panels.",
+   "scene": "Plain pure paper-white seamless background across all four panels with zero vignette, zero grey wash, no environment, no props, no furniture, and no floor line.",
+   "lighting": "Bright, even high-key front studio lighting across all four panels, soft contact shadows only beneath the feet in the lower panels, crisp silhouette edges against the white, and identical shading consistency across the entire sheet.",
+   "default_character": "A single anime character repeated identically across all four turnaround panels with production accuracy.",
+   "default_outfit": "Render her outfit design with identical production accuracy in all four panels, every seam, edge, trim, and hanging layer clearly separated and consistent from front, side, and back views.",
+   "quality": "Production turnaround sheet quality, no annotation labels, no arrows, no measurement marks, no text, no letters, no logo, no watermark, no signature.",
+   "raw": "vertical 9:16 character turnaround sheet on a plain pure-white background, the same single character repeated in four views, identical proportions and identical design in every one of the four views\n\na clean two-by-two grid divided by thin light-grey rules, every panel shot from the same eye-level camera looking straight ahead: the upper-left panel holds a tight front head-and-neck close-up framed from the crown of her head down to the base of her neck, the head filling that panel edge to edge and the shoulder line sitting below the crop; the upper-right panel holds a tight side-profile head-and-neck close-up framed the same way from the crown of her head down to the base of her neck; the lower-left panel holds a full-height front view with both feet visible, the head near the top of its panel and the feet near the bottom of its panel; the lower-right panel holds a full-height rear view with both feet visible at the same scale\n\neach panel frames its own figure without overlapping the panel beside it, all four figures share one scale and one ground line, arms relaxed at her sides in every view, neutral calm expression, the side profile shows the exact nose line and jaw line, the rear view shows the back of her hair exactly as designed\n\nbright high-key studio lighting from the front in all four panels, the white background stays clean paper white across every panel with no vignette and no grey wash, soft contact shadows only beneath the figures, crisp silhouette edges against the white, identical color and identical shading across the whole sheet\n\npreserve every identity anchor with production accuracy in all four panels: the same hair color, length, parting and tips, the same eye color and eye shape, the same skin tone, the same body proportions from shoulder width to leg length, the same small accessories in the same positions\n\nrender her known design with production accuracy in all four panels, every seam, edge and trim clearly separated, the weight of each layer readable from the way it hangs, colors saturated and clean rather than graded\n\nclean production turnaround rendering, precise anime linework, flat cel shading with restrained soft gradients, natural skin color, the background stays empty pure white, no environment, no props, no furniture, no floor line, no annotation labels, no arrows, no measurement marks, no text, no letters, no logo, no watermark, no signature",
+   "zh_slots": {
+    "meta": [
+     "人物设定四视图",
+     "2x2标准网格",
+     "纯白无影棚拍",
+     "多视角一致性"
+    ],
+    "style": "专业动画制作级角色设定四视图（Turnaround Sheet），精准动漫线稿、平涂赛璐珞上色、自然肤色，四个画格色彩、光影与比例完全一致。",
+    "composition": "纯白背景上由细浅灰线条整齐划分为 2×2 四格网格，展示完全相同的单一角色 {char} 的四个平视标准视角：左上格为头顶至颈底的正面大头特写；右上格为同比例正侧面大头特写；左下格为完整双脚可见的正面全身站姿；右下格为同比例同地平线的背面全身站姿。",
+    "pose_action": "四个画格中的 {char} 均保持平和自然神情、双臂放松垂于体侧、彼此绝不越界重叠；侧面精准呈现鼻梁与下颌线，背面完整呈现后脑发型与服饰背面结构，所有身份锚点与服装细节在四格间保持 100% 一致。",
+    "scene": "四个画格均为纯粹纸白无缝背景，无暗角、无灰底、无环境道具、无家具、无地平线。",
+    "lighting": "四格统一的明亮正面高调平光，仅在下方两个全身格脚底保留轻微接触阴影，轮廓清晰锐利。",
+    "default_character": "单一二次元角色在四格中保持完全一致的外貌与比例。",
+    "default_outfit": "在四个视角中保持完全一致的服装设计，正面、侧面与背面的每道缝线、衣领、配饰与衣摆结构严密对应。",
+    "quality": "专业角色转面设定图品质，不出现任何标注文字、箭头、标尺、字母、Logo 或水印。"
+   },
+   "layout": {
+    "canvas": "multi_panel",
+    "palette": [
+     "纯白底 #FFFFFF",
+     "浅灰分割线 #D8D8D8"
+    ],
+    "items": [
+     {
+      "id": "panel_tl_front_head",
+      "label": "character",
+      "role": "character",
+      "bbox": [
+       0.02,
+       0.02,
+       0.36,
+       0.48
+      ],
+      "caption": "【左上格·正面大头特写】平视正面头颈特写，画面从发顶至颈部底端，清晰展示五官、瞳色、刘海与发饰。{identity}"
+     },
+     {
+      "id": "panel_tr_side_head",
+      "label": "character",
+      "role": "character",
+      "bbox": [
+       0.02,
+       0.52,
+       0.36,
+       0.98
+      ],
+      "caption": "【右上格·侧面大头特写】同比例正侧面头颈特写，精准呈现鼻梁、下颌轮廓、耳侧发丝与侧面发饰。{identity}"
+     },
+     {
+      "id": "panel_bl_front_full",
+      "label": "character",
+      "role": "character",
+      "bbox": [
+       0.4,
+       0.02,
+       0.98,
+       0.48
+      ],
+      "caption": "【左下格·正面全身】平视正面全身站姿，双臂自然垂于身侧，从头顶到双脚完整清晰可见。{character_full}"
+     },
+     {
+      "id": "panel_br_back_full",
+      "label": "character",
+      "role": "character",
+      "bbox": [
+       0.4,
+       0.52,
+       0.98,
+       0.98
+      ],
+      "caption": "【右下格·背面全身】同比例平视背面全身站姿，清晰展示后脑发型长度与服装背面完整结构，双脚完整可见。{identity} {outfit}"
+     }
+    ]
+   }
+  }
+ ]
+}
